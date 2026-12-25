@@ -1,0 +1,32 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Raw datasets
+data/raw/
+
+# Generated processed data
+data/processed/
+
+# Trained model files
+models/**/*.h5
+models/**/*.keras
+models/**/*.pkl
+models/**/*.joblib
+models/**/*.npz
+
+# Generated reports
+reports/
+
+# Logs
+*.log
